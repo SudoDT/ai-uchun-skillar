@@ -1,0 +1,59 @@
+{
+  "name": "okta",
+  "version": "1.0.0",
+  "description": "Enterprise Identity Provider and SSO.",
+  "categories": [
+    "Authentication",
+    "Enterprise"
+  ],
+  "languages": [
+    "typescript",
+    "python"
+  ],
+  "author": "Awesome API Skills Team",
+  "license": "MIT",
+  "links": {
+    "API Reference": "https://developer.okta.com/docs/reference/"
+  },
+  "relationships": [
+    {
+      "target": "oauth2",
+      "type": "implements"
+    },
+    {
+      "target": "openid-connect",
+      "type": "implements"
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "validationStatus": "validated",
+  "maintainer": "Awesome API Skills Team",
+  "lastUpdated": "2026-07-02",
+  "documentationSource": "https://developer.okta.com/docs/reference/",
+  "supportedAgents": [
+    "cursor",
+    "claude-code",
+    "cline",
+    "continue"
+  ],
+  "compatibility": "SKILL.md v1.0",
+  "lastVerified": "2026-07-02",
+  "id": "okta",
+  "sdkLanguages": [
+    "typescript",
+    "python"
+  ],
+  "authType": "oauth2",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "okta",
+    "authentication",
+    "enterprise",
+    "oauth2",
+    "queues",
+    "observability",
+    "auth"
+  ]
+}

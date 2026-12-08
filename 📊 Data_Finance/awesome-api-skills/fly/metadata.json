@@ -1,0 +1,54 @@
+{
+  "name": "fly",
+  "version": "1.0.0",
+  "description": "Deploy app servers close to your users.",
+  "categories": [
+    "Cloud",
+    "DevOps"
+  ],
+  "languages": [
+    "typescript",
+    "python",
+    "go"
+  ],
+  "author": "Awesome API Skills Team",
+  "license": "MIT",
+  "links": {
+    "Machines API Docs": "https://fly.io/docs/machines/api/"
+  },
+  "relatedSkills": [
+    "turso",
+    "render"
+  ],
+  "schemaVersion": "1.0.0",
+  "validationStatus": "validated",
+  "maintainer": "Awesome API Skills Team",
+  "lastUpdated": "2026-07-02",
+  "documentationSource": "https://fly.io/docs/machines/api/",
+  "supportedAgents": [
+    "cursor",
+    "claude-code",
+    "cline",
+    "continue"
+  ],
+  "compatibility": "SKILL.md v1.0",
+  "lastVerified": "2026-07-02",
+  "id": "fly",
+  "sdkLanguages": [
+    "typescript",
+    "python",
+    "go"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "fly",
+    "cloud",
+    "devops",
+    "sql",
+    "queues",
+    "observability"
+  ]
+}

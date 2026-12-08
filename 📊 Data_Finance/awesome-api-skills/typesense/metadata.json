@@ -1,0 +1,52 @@
+{
+  "name": "typesense",
+  "version": "1.0.0",
+  "description": "Fast, typo-tolerant open-source search engine.",
+  "categories": [
+    "Search",
+    "Databases"
+  ],
+  "languages": [
+    "typescript",
+    "python",
+    "go"
+  ],
+  "author": "Awesome API Skills Team",
+  "license": "MIT",
+  "links": {
+    "Typesense API": "https://typesense.org/docs/"
+  },
+  "relatedSkills": [
+    "meilisearch",
+    "algolia"
+  ],
+  "schemaVersion": "1.0.0",
+  "validationStatus": "validated",
+  "maintainer": "Awesome API Skills Team",
+  "lastUpdated": "2026-07-02",
+  "documentationSource": "https://typesense.org/docs/",
+  "supportedAgents": [
+    "cursor",
+    "claude-code",
+    "cline",
+    "continue"
+  ],
+  "compatibility": "SKILL.md v1.0",
+  "lastVerified": "2026-07-02",
+  "id": "typesense",
+  "sdkLanguages": [
+    "typescript",
+    "python",
+    "go"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "typesense",
+    "search",
+    "databases",
+    "queues"
+  ]
+}

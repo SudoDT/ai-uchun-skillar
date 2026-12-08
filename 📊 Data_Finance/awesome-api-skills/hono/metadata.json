@@ -1,0 +1,70 @@
+{
+  "name": "hono",
+  "version": "1.0.0",
+  "description": "Ultrafast web framework for the Edges.",
+  "categories": [
+    "Backend Frameworks"
+  ],
+  "languages": [
+    "typescript"
+  ],
+  "author": "Awesome API Skills Team",
+  "license": "MIT",
+  "links": {
+    "Hono Docs": "https://hono.dev/"
+  },
+  "learningLevel": "intermediate",
+  "useCases": [
+    "Edge Computing",
+    "Microservices"
+  ],
+  "deploymentTargets": [
+    "cloudflare",
+    "vercel",
+    "deno",
+    "bun"
+  ],
+  "ecosystem": "javascript",
+  "maintainers": [
+    "honojs"
+  ],
+  "stability": "production",
+  "relationships": [
+    {
+      "target": "express",
+      "type": "alternative_to"
+    },
+    {
+      "target": "cloudflare",
+      "type": "deploys_to"
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "validationStatus": "validated",
+  "maintainer": "Awesome API Skills Team",
+  "lastUpdated": "2026-07-02",
+  "documentationSource": "https://hono.dev/",
+  "supportedAgents": [
+    "cursor",
+    "claude-code",
+    "cline",
+    "continue"
+  ],
+  "compatibility": "SKILL.md v1.0",
+  "lastVerified": "2026-07-02",
+  "id": "hono",
+  "sdkLanguages": [
+    "typescript"
+  ],
+  "authType": "basic",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "hono",
+    "backend-frameworks",
+    "observability",
+    "serverless",
+    "auth"
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "name": "mysql",
+  "version": "1.0.0",
+  "description": "The world's most popular open source database.",
+  "categories": [
+    "Databases"
+  ],
+  "languages": [
+    "sql"
+  ],
+  "author": "Awesome API Skills Team",
+  "license": "MIT",
+  "links": {
+    "MySQL Docs": "https://dev.mysql.com/doc/"
+  },
+  "learningLevel": "intermediate",
+  "useCases": [
+    "Relational Database",
+    "Web Apps"
+  ],
+  "deploymentTargets": [
+    "planetscale",
+    "aws",
+    "gcp"
+  ],
+  "ecosystem": "database",
+  "maintainers": [
+    "oracle"
+  ],
+  "stability": "production",
+  "relationships": [
+    {
+      "target": "planetscale",
+      "type": "extended_by"
+    },
+    {
+      "target": "prisma",
+      "type": "integrates_with"
+    },
+    {
+      "target": "postgresql",
+      "type": "alternative_to"
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "validationStatus": "validated",
+  "maintainer": "Awesome API Skills Team",
+  "lastUpdated": "2026-07-02",
+  "documentationSource": "https://dev.mysql.com/doc/",
+  "supportedAgents": [
+    "cursor",
+    "claude-code",
+    "cline",
+    "continue"
+  ],
+  "compatibility": "SKILL.md v1.0",
+  "lastVerified": "2026-07-02",
+  "id": "mysql",
+  "sdkLanguages": [
+    "sql"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "mysql",
+    "databases",
+    "sql"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "planetscale",
+  "version": "1.0.0",
+  "description": "Serverless MySQL database built on Vitess.",
+  "categories": [
+    "Databases",
+    "Cloud"
+  ],
+  "languages": [
+    "typescript",
+    "python",
+    "go"
+  ],
+  "author": "Awesome API Skills Team",
+  "license": "MIT",
+  "links": {
+    "PlanetScale Serverless JS": "https://github.com/planetscale/database-js"
+  },
+  "relatedSkills": [
+    "vercel",
+    "cloudflare",
+    "clerk"
+  ],
+  "schemaVersion": "1.0.0",
+  "validationStatus": "validated",
+  "maintainer": "Awesome API Skills Team",
+  "lastUpdated": "2026-07-02",
+  "documentationSource": "https://github.com/planetscale/database-js",
+  "supportedAgents": [
+    "cursor",
+    "claude-code",
+    "cline",
+    "continue"
+  ],
+  "compatibility": "SKILL.md v1.0",
+  "lastVerified": "2026-07-02",
+  "id": "planetscale",
+  "sdkLanguages": [
+    "typescript",
+    "python",
+    "go"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "planetscale",
+    "databases",
+    "cloud",
+    "sql",
+    "queues",
+    "serverless"
+  ]
+}

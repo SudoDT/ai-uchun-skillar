@@ -1,0 +1,49 @@
+{
+  "name": "supabase",
+  "version": "1.0.0",
+  "description": "Open source Firebase alternative based on PostgreSQL.",
+  "categories": [
+    "Databases",
+    "Authentication"
+  ],
+  "languages": [
+    "typescript",
+    "python"
+  ],
+  "author": "Awesome API Skills Team",
+  "license": "MIT",
+  "links": {
+    "API Reference": "https://supabase.com/docs/reference"
+  },
+  "schemaVersion": "1.0.0",
+  "validationStatus": "validated",
+  "maintainer": "Awesome API Skills Team",
+  "lastUpdated": "2026-07-02",
+  "documentationSource": "https://supabase.com/docs/reference",
+  "supportedAgents": [
+    "cursor",
+    "claude-code",
+    "cline",
+    "continue"
+  ],
+  "compatibility": "SKILL.md v1.0",
+  "lastVerified": "2026-07-02",
+  "id": "supabase",
+  "sdkLanguages": [
+    "typescript",
+    "python"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "supabase",
+    "databases",
+    "authentication",
+    "sql",
+    "queues",
+    "serverless",
+    "auth"
+  ]
+}

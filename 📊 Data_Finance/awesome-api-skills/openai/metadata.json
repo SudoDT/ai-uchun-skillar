@@ -1,0 +1,51 @@
+{
+  "name": "openai",
+  "version": "1.0.0",
+  "description": "Artificial Intelligence APIs including GPT-4 and DALL-E.",
+  "categories": [
+    "AI",
+    "Developer Tools"
+  ],
+  "languages": [
+    "typescript",
+    "python"
+  ],
+  "author": "Awesome API Skills Team",
+  "license": "MIT",
+  "links": {
+    "API Reference": "https://platform.openai.com/docs/api-reference"
+  },
+  "schemaVersion": "1.0.0",
+  "validationStatus": "validated",
+  "maintainer": "Awesome API Skills Team",
+  "lastUpdated": "2026-07-02",
+  "documentationSource": "https://platform.openai.com/docs/api-reference",
+  "supportedAgents": [
+    "cursor",
+    "claude-code",
+    "cline",
+    "continue"
+  ],
+  "compatibility": "SKILL.md v1.0",
+  "lastVerified": "2026-11-18",
+  "id": "openai",
+  "sdkLanguages": [
+    "typescript",
+    "python"
+  ],
+  "authType": "bearer",
+  "official": false,
+  "verified": false,
+  "verificationTier": "documentation_checked",
+  "tags": [
+    "openai",
+    "ai",
+    "developer-tools",
+    "embeddings",
+    "streaming",
+    "payments",
+    "queues",
+    "observability",
+    "auth"
+  ]
+}

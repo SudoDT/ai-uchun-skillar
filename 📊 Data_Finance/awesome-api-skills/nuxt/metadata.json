@@ -1,0 +1,72 @@
+{
+  "name": "nuxt",
+  "version": "1.0.0",
+  "description": "The Intuitive Vue Framework.",
+  "categories": [
+    "Frontend Frameworks"
+  ],
+  "languages": [
+    "typescript"
+  ],
+  "author": "Awesome API Skills Team",
+  "license": "MIT",
+  "links": {
+    "Nuxt Docs": "https://nuxt.com/docs"
+  },
+  "learningLevel": "advanced",
+  "useCases": [
+    "SSR",
+    "SSG",
+    "SEO"
+  ],
+  "deploymentTargets": [
+    "vercel",
+    "docker",
+    "render"
+  ],
+  "ecosystem": "vue",
+  "maintainers": [
+    "nuxt"
+  ],
+  "stability": "production",
+  "relationships": [
+    {
+      "target": "vue",
+      "type": "depends_on"
+    },
+    {
+      "target": "nextjs",
+      "type": "alternative_to"
+    },
+    {
+      "target": "vercel",
+      "type": "deploys_to"
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "validationStatus": "validated",
+  "maintainer": "Awesome API Skills Team",
+  "lastUpdated": "2026-07-02",
+  "documentationSource": "https://nuxt.com/docs",
+  "supportedAgents": [
+    "cursor",
+    "claude-code",
+    "cline",
+    "continue"
+  ],
+  "compatibility": "SKILL.md v1.0",
+  "lastVerified": "2026-07-02",
+  "id": "nuxt",
+  "sdkLanguages": [
+    "typescript"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "nuxt",
+    "frontend-frameworks",
+    "observability"
+  ]
+}

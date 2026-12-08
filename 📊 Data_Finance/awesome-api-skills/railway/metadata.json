@@ -1,0 +1,55 @@
+{
+  "name": "railway",
+  "version": "1.0.0",
+  "description": "Infrastructure platform to provision infrastructure, develop locally, and deploy.",
+  "categories": [
+    "Cloud",
+    "DevOps"
+  ],
+  "languages": [
+    "typescript",
+    "python",
+    "go"
+  ],
+  "author": "Awesome API Skills Team",
+  "license": "MIT",
+  "links": {
+    "Railway API": "https://docs.railway.app/reference/public-api"
+  },
+  "relatedSkills": [
+    "render",
+    "fly",
+    "github"
+  ],
+  "schemaVersion": "1.0.0",
+  "validationStatus": "validated",
+  "maintainer": "Awesome API Skills Team",
+  "lastUpdated": "2026-07-02",
+  "documentationSource": "https://docs.railway.app/reference/public-api",
+  "supportedAgents": [
+    "cursor",
+    "claude-code",
+    "cline",
+    "continue"
+  ],
+  "compatibility": "SKILL.md v1.0",
+  "lastVerified": "2026-07-02",
+  "id": "railway",
+  "sdkLanguages": [
+    "typescript",
+    "python",
+    "go"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "railway",
+    "cloud",
+    "devops",
+    "graphql",
+    "queues",
+    "observability"
+  ]
+}

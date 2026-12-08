@@ -1,0 +1,47 @@
+{
+  "name": "algolia",
+  "version": "1.0.0",
+  "description": "Hosted Search API.",
+  "categories": [
+    "Search"
+  ],
+  "languages": [
+    "typescript",
+    "python"
+  ],
+  "author": "Awesome API Skills Team",
+  "license": "MIT",
+  "links": {
+    "API Reference": "https://www.algolia.com/doc/api-reference/"
+  },
+  "schemaVersion": "1.0.0",
+  "validationStatus": "validated",
+  "maintainer": "Awesome API Skills Team",
+  "lastUpdated": "2026-07-02",
+  "documentationSource": "https://www.algolia.com/doc/api-reference/",
+  "supportedAgents": [
+    "cursor",
+    "claude-code",
+    "cline",
+    "continue"
+  ],
+  "compatibility": "SKILL.md v1.0",
+  "lastVerified": "2026-07-02",
+  "id": "algolia",
+  "sdkLanguages": [
+    "typescript",
+    "python"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "algolia",
+    "search",
+    "queues",
+    "observability",
+    "serverless",
+    "auth"
+  ]
+}

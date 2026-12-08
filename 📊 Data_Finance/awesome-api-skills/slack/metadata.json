@@ -1,0 +1,60 @@
+{
+  "name": "slack",
+  "version": "1.0.0",
+  "description": "Team communication platform.",
+  "categories": [
+    "Messaging",
+    "Productivity"
+  ],
+  "languages": [
+    "typescript",
+    "python"
+  ],
+  "author": "Awesome API Skills Team",
+  "license": "MIT",
+  "links": {
+    "API Reference": "https://api.slack.com/apis"
+  },
+  "relationships": [
+    {
+      "target": "github-actions",
+      "type": "integrates_with"
+    },
+    {
+      "target": "sentry",
+      "type": "integrates_with"
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "validationStatus": "validated",
+  "maintainer": "Awesome API Skills Team",
+  "lastUpdated": "2026-07-02",
+  "documentationSource": "https://api.slack.com/apis",
+  "supportedAgents": [
+    "cursor",
+    "claude-code",
+    "cline",
+    "continue"
+  ],
+  "compatibility": "SKILL.md v1.0",
+  "lastVerified": "2026-07-02",
+  "id": "slack",
+  "sdkLanguages": [
+    "typescript",
+    "python"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "slack",
+    "messaging",
+    "productivity",
+    "webhooks",
+    "oauth2",
+    "queues",
+    "observability",
+    "auth"
+  ]
+}

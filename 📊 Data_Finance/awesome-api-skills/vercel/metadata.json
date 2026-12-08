@@ -1,0 +1,50 @@
+{
+  "name": "vercel",
+  "version": "1.0.0",
+  "description": "Platform for frontend frameworks and static sites.",
+  "categories": [
+    "Cloud",
+    "DevOps"
+  ],
+  "languages": [
+    "typescript",
+    "go"
+  ],
+  "author": "Awesome API Skills Team",
+  "license": "MIT",
+  "links": {
+    "API Reference": "https://vercel.com/docs/rest-api"
+  },
+  "schemaVersion": "1.0.0",
+  "validationStatus": "validated",
+  "maintainer": "Awesome API Skills Team",
+  "lastUpdated": "2026-07-02",
+  "documentationSource": "https://vercel.com/docs/rest-api",
+  "supportedAgents": [
+    "cursor",
+    "claude-code",
+    "cline",
+    "continue"
+  ],
+  "compatibility": "SKILL.md v1.0",
+  "lastVerified": "2026-07-02",
+  "id": "vercel",
+  "sdkLanguages": [
+    "typescript",
+    "go"
+  ],
+  "authType": "bearer",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "vercel",
+    "cloud",
+    "devops",
+    "embeddings",
+    "queues",
+    "observability",
+    "serverless",
+    "auth"
+  ]
+}

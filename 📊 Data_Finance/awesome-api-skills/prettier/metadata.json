@@ -1,0 +1,64 @@
+{
+  "name": "prettier",
+  "version": "1.0.0",
+  "description": "Opinionated Code Formatter.",
+  "categories": [
+    "Developer Tools"
+  ],
+  "languages": [
+    "json"
+  ],
+  "author": "Awesome API Skills Team",
+  "license": "MIT",
+  "links": {
+    "Prettier Docs": "https://prettier.io/docs/en/"
+  },
+  "learningLevel": "beginner",
+  "useCases": [
+    "Formatting"
+  ],
+  "deploymentTargets": [
+    "any"
+  ],
+  "ecosystem": "javascript",
+  "maintainers": [
+    "prettier"
+  ],
+  "stability": "production",
+  "relationships": [
+    {
+      "target": "eslint",
+      "type": "works_well_with"
+    },
+    {
+      "target": "biome",
+      "type": "alternative_to"
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "validationStatus": "validated",
+  "maintainer": "Awesome API Skills Team",
+  "lastUpdated": "2026-07-02",
+  "documentationSource": "https://prettier.io/docs/en/",
+  "supportedAgents": [
+    "cursor",
+    "claude-code",
+    "cline",
+    "continue"
+  ],
+  "compatibility": "SKILL.md v1.0",
+  "lastVerified": "2026-07-02",
+  "id": "prettier",
+  "sdkLanguages": [
+    "json"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "prettier",
+    "developer-tools",
+    "observability"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "name": "aws-dynamodb",
+  "version": "1.0.0",
+  "description": "NoSQL key-value and document database.",
+  "categories": [
+    "Databases",
+    "Cloud"
+  ],
+  "languages": [
+    "typescript",
+    "python"
+  ],
+  "author": "Awesome API Skills Team",
+  "license": "MIT",
+  "links": {
+    "API Reference": "https://docs.aws.amazon.com/AWSJavaScriptSDK/v3/latest/clients/client-dynamodb/"
+  },
+  "relationships": [
+    {
+      "target": "terraform",
+      "type": "provisioned_by"
+    },
+    {
+      "target": "pulumi",
+      "type": "provisioned_by"
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "validationStatus": "validated",
+  "maintainer": "Awesome API Skills Team",
+  "lastUpdated": "2026-07-02",
+  "documentationSource": "https://docs.aws.amazon.com/AWSJavaScriptSDK/v3/latest/clients/client-dynamodb/",
+  "supportedAgents": [
+    "cursor",
+    "claude-code",
+    "cline",
+    "continue"
+  ],
+  "compatibility": "SKILL.md v1.0",
+  "lastVerified": "2026-07-02",
+  "id": "aws-dynamodb",
+  "sdkLanguages": [
+    "typescript",
+    "python"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "aws-dynamodb",
+    "aws",
+    "dynamodb",
+    "databases",
+    "cloud",
+    "queues",
+    "auth"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "name": "kafka",
+  "version": "1.0.0",
+  "description": "Distributed event streaming platform.",
+  "categories": [
+    "Messaging",
+    "Enterprise"
+  ],
+  "languages": [
+    "yaml"
+  ],
+  "author": "Awesome API Skills Team",
+  "license": "MIT",
+  "links": {
+    "Kafka Docs": "https://kafka.apache.org/documentation/"
+  },
+  "learningLevel": "advanced",
+  "useCases": [
+    "Event Sourcing",
+    "High Throughput Data Pipelines"
+  ],
+  "deploymentTargets": [
+    "aws",
+    "gcp",
+    "kubernetes"
+  ],
+  "ecosystem": "infrastructure",
+  "maintainers": [
+    "apache"
+  ],
+  "stability": "production",
+  "relationships": [
+    {
+      "target": "rabbitmq",
+      "type": "alternative_to"
+    },
+    {
+      "target": "redis-streams",
+      "type": "alternative_to"
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "validationStatus": "validated",
+  "maintainer": "Awesome API Skills Team",
+  "lastUpdated": "2026-07-02",
+  "documentationSource": "https://kafka.apache.org/documentation/",
+  "supportedAgents": [
+    "cursor",
+    "claude-code",
+    "cline",
+    "continue"
+  ],
+  "compatibility": "SKILL.md v1.0",
+  "lastVerified": "2026-07-02",
+  "id": "kafka",
+  "sdkLanguages": [
+    "yaml"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "kafka",
+    "messaging",
+    "enterprise",
+    "streaming",
+    "queues",
+    "observability",
+    "auth"
+  ]
+}

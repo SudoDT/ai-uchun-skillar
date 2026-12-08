@@ -1,0 +1,72 @@
+{
+  "name": "cloudflare-workers",
+  "version": "1.0.0",
+  "description": "Build serverless applications and deploy globally across the Cloudflare edge network.",
+  "categories": [
+    "Cloud",
+    "Developer Tools"
+  ],
+  "languages": [
+    "typescript"
+  ],
+  "author": "Awesome API Skills Team",
+  "license": "MIT",
+  "links": {
+    "Cloudflare Docs": "https://developers.cloudflare.com/workers/"
+  },
+  "learningLevel": "intermediate",
+  "useCases": [
+    "Edge Computing",
+    "Serverless API"
+  ],
+  "deploymentTargets": [
+    "cloudflare"
+  ],
+  "ecosystem": "javascript",
+  "maintainers": [
+    "cloudflare"
+  ],
+  "stability": "production",
+  "relationships": [
+    {
+      "target": "hono",
+      "type": "works_well_with"
+    },
+    {
+      "target": "drizzle",
+      "type": "integrates_with"
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "validationStatus": "validated",
+  "maintainer": "Awesome API Skills Team",
+  "lastUpdated": "2026-07-02",
+  "documentationSource": "https://developers.cloudflare.com/workers/",
+  "supportedAgents": [
+    "cursor",
+    "claude-code",
+    "cline",
+    "continue"
+  ],
+  "compatibility": "SKILL.md v1.0",
+  "lastVerified": "2026-07-02",
+  "id": "cloudflare-workers",
+  "sdkLanguages": [
+    "typescript"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "cloudflare-workers",
+    "cloudflare",
+    "workers",
+    "cloud",
+    "developer-tools",
+    "email",
+    "queues",
+    "observability",
+    "serverless"
+  ]
+}

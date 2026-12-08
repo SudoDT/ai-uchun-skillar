@@ -1,0 +1,72 @@
+{
+  "name": "react",
+  "version": "1.0.0",
+  "description": "The library for web and native user interfaces.",
+  "categories": [
+    "Frontend Frameworks"
+  ],
+  "languages": [
+    "typescript"
+  ],
+  "author": "Awesome API Skills Team",
+  "license": "MIT",
+  "links": {
+    "React.dev": "https://react.dev/"
+  },
+  "learningLevel": "intermediate",
+  "useCases": [
+    "SPA",
+    "UI Components"
+  ],
+  "deploymentTargets": [
+    "aws-s3",
+    "vercel",
+    "cloudflare"
+  ],
+  "ecosystem": "javascript",
+  "maintainers": [
+    "meta"
+  ],
+  "stability": "production",
+  "relationships": [
+    {
+      "target": "nextjs",
+      "type": "extended_by"
+    },
+    {
+      "target": "vue",
+      "type": "alternative_to"
+    },
+    {
+      "target": "sveltekit",
+      "type": "alternative_to"
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "validationStatus": "validated",
+  "maintainer": "Awesome API Skills Team",
+  "lastUpdated": "2026-07-02",
+  "documentationSource": "https://react.dev/",
+  "supportedAgents": [
+    "cursor",
+    "claude-code",
+    "cline",
+    "continue"
+  ],
+  "compatibility": "SKILL.md v1.0",
+  "lastVerified": "2026-07-02",
+  "id": "react",
+  "sdkLanguages": [
+    "typescript"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "react",
+    "frontend-frameworks",
+    "observability",
+    "auth"
+  ]
+}

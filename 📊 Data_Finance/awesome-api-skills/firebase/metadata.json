@@ -1,0 +1,48 @@
+{
+  "name": "firebase",
+  "version": "1.0.0",
+  "description": "Backend-as-a-Service by Google.",
+  "categories": [
+    "Cloud",
+    "Databases"
+  ],
+  "languages": [
+    "typescript",
+    "python"
+  ],
+  "author": "Awesome API Skills Team",
+  "license": "MIT",
+  "links": {
+    "API Reference": "https://firebase.google.com/docs/admin/setup"
+  },
+  "schemaVersion": "1.0.0",
+  "validationStatus": "validated",
+  "maintainer": "Awesome API Skills Team",
+  "lastUpdated": "2026-07-02",
+  "documentationSource": "https://firebase.google.com/docs/admin/setup",
+  "supportedAgents": [
+    "cursor",
+    "claude-code",
+    "cline",
+    "continue"
+  ],
+  "compatibility": "SKILL.md v1.0",
+  "lastVerified": "2026-07-02",
+  "id": "firebase",
+  "sdkLanguages": [
+    "typescript",
+    "python"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "firebase",
+    "cloud",
+    "databases",
+    "queues",
+    "serverless",
+    "auth"
+  ]
+}

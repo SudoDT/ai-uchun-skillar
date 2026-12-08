@@ -1,0 +1,73 @@
+{
+  "name": "argo-cd",
+  "version": "1.0.0",
+  "description": "Declarative continuous deployment for Kubernetes.",
+  "categories": [
+    "CI/CD",
+    "Infrastructure"
+  ],
+  "languages": [
+    "yaml"
+  ],
+  "author": "Awesome API Skills Team",
+  "license": "MIT",
+  "links": {
+    "Argo CD Docs": "https://argo-cd.readthedocs.io/"
+  },
+  "learningLevel": "advanced",
+  "useCases": [
+    "GitOps",
+    "Kubernetes"
+  ],
+  "deploymentTargets": [
+    "kubernetes"
+  ],
+  "ecosystem": "devops",
+  "maintainers": [
+    "cncf"
+  ],
+  "stability": "production",
+  "relationships": [
+    {
+      "target": "kubernetes",
+      "type": "depends_on"
+    },
+    {
+      "target": "helm",
+      "type": "works_well_with"
+    },
+    {
+      "target": "github-actions",
+      "type": "alternative_to"
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "validationStatus": "validated",
+  "maintainer": "Awesome API Skills Team",
+  "lastUpdated": "2026-07-02",
+  "documentationSource": "https://argo-cd.readthedocs.io/",
+  "supportedAgents": [
+    "cursor",
+    "claude-code",
+    "cline",
+    "continue"
+  ],
+  "compatibility": "SKILL.md v1.0",
+  "lastVerified": "2026-07-02",
+  "id": "argo-cd",
+  "sdkLanguages": [
+    "yaml"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "argo-cd",
+    "argo",
+    "ci-cd",
+    "infrastructure",
+    "observability",
+    "auth"
+  ]
+}

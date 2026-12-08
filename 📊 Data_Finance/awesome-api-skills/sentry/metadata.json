@@ -1,0 +1,60 @@
+{
+  "name": "sentry",
+  "version": "1.0.0",
+  "description": "Application performance monitoring and error tracking.",
+  "categories": [
+    "Monitoring"
+  ],
+  "languages": [
+    "typescript",
+    "python"
+  ],
+  "author": "Awesome API Skills Team",
+  "license": "MIT",
+  "links": {
+    "API Reference": "https://docs.sentry.io/api/"
+  },
+  "relationships": [
+    {
+      "target": "nextjs",
+      "type": "monitors"
+    },
+    {
+      "target": "express",
+      "type": "monitors"
+    },
+    {
+      "target": "fastapi",
+      "type": "monitors"
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "validationStatus": "validated",
+  "maintainer": "Awesome API Skills Team",
+  "lastUpdated": "2026-07-02",
+  "documentationSource": "https://docs.sentry.io/api/",
+  "supportedAgents": [
+    "cursor",
+    "claude-code",
+    "cline",
+    "continue"
+  ],
+  "compatibility": "SKILL.md v1.0",
+  "lastVerified": "2026-07-02",
+  "id": "sentry",
+  "sdkLanguages": [
+    "typescript",
+    "python"
+  ],
+  "authType": "bearer",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "sentry",
+    "monitoring",
+    "queues",
+    "observability",
+    "auth"
+  ]
+}

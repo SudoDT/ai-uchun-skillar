@@ -1,0 +1,55 @@
+{
+  "name": "mongodb-atlas",
+  "version": "1.0.0",
+  "description": "Fully managed MongoDB cloud database.",
+  "categories": [
+    "Databases",
+    "Cloud"
+  ],
+  "languages": [
+    "typescript",
+    "python"
+  ],
+  "author": "Awesome API Skills Team",
+  "license": "MIT",
+  "links": {
+    "API Reference": "https://www.mongodb.com/docs/atlas/reference/api-resources/"
+  },
+  "relationships": [
+    {
+      "target": "prisma",
+      "type": "integrates_with"
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "validationStatus": "validated",
+  "maintainer": "Awesome API Skills Team",
+  "lastUpdated": "2026-07-02",
+  "documentationSource": "https://www.mongodb.com/docs/atlas/reference/api-resources/",
+  "supportedAgents": [
+    "cursor",
+    "claude-code",
+    "cline",
+    "continue"
+  ],
+  "compatibility": "SKILL.md v1.0",
+  "lastVerified": "2026-07-02",
+  "id": "mongodb-atlas",
+  "sdkLanguages": [
+    "typescript",
+    "python"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "mongodb-atlas",
+    "mongodb",
+    "atlas",
+    "databases",
+    "cloud",
+    "queues",
+    "auth"
+  ]
+}

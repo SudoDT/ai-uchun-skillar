@@ -1,0 +1,75 @@
+{
+  "name": "express",
+  "version": "1.0.0",
+  "description": "Fast, unopinionated, minimalist web framework for Node.js.",
+  "categories": [
+    "Backend Frameworks"
+  ],
+  "languages": [
+    "typescript"
+  ],
+  "author": "Awesome API Skills Team",
+  "license": "MIT",
+  "links": {
+    "Express Docs": "https://expressjs.com/"
+  },
+  "learningLevel": "beginner",
+  "useCases": [
+    "REST APIs",
+    "Microservices"
+  ],
+  "deploymentTargets": [
+    "docker",
+    "render",
+    "railway"
+  ],
+  "ecosystem": "javascript",
+  "maintainers": [
+    "expressjs"
+  ],
+  "stability": "production",
+  "relationships": [
+    {
+      "target": "fastapi",
+      "type": "alternative_to"
+    },
+    {
+      "target": "hono",
+      "type": "alternative_to"
+    },
+    {
+      "target": "nestjs",
+      "type": "alternative_to"
+    },
+    {
+      "target": "redis",
+      "type": "works_well_with"
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "validationStatus": "validated",
+  "maintainer": "Awesome API Skills Team",
+  "lastUpdated": "2026-07-02",
+  "documentationSource": "https://expressjs.com/",
+  "supportedAgents": [
+    "cursor",
+    "claude-code",
+    "cline",
+    "continue"
+  ],
+  "compatibility": "SKILL.md v1.0",
+  "lastVerified": "2026-07-02",
+  "id": "express",
+  "sdkLanguages": [
+    "typescript"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "express",
+    "backend-frameworks",
+    "observability"
+  ]
+}

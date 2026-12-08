@@ -1,0 +1,70 @@
+{
+  "name": "deno-deploy",
+  "version": "1.0.0",
+  "description": "Distributed system that runs JavaScript, TypeScript, and WebAssembly at the edge.",
+  "categories": [
+    "Cloud",
+    "Developer Tools"
+  ],
+  "languages": [
+    "typescript"
+  ],
+  "author": "Awesome API Skills Team",
+  "license": "MIT",
+  "links": {
+    "Deno Deploy Docs": "https://deno.com/deploy/docs"
+  },
+  "learningLevel": "intermediate",
+  "useCases": [
+    "Edge Computing",
+    "Serverless API"
+  ],
+  "deploymentTargets": [
+    "deno-deploy"
+  ],
+  "ecosystem": "javascript",
+  "maintainers": [
+    "denoland"
+  ],
+  "stability": "production",
+  "relationships": [
+    {
+      "target": "cloudflare-workers",
+      "type": "alternative_to"
+    },
+    {
+      "target": "hono",
+      "type": "works_well_with"
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "validationStatus": "validated",
+  "maintainer": "Awesome API Skills Team",
+  "lastUpdated": "2026-07-02",
+  "documentationSource": "https://deno.com/deploy/docs",
+  "supportedAgents": [
+    "cursor",
+    "claude-code",
+    "cline",
+    "continue"
+  ],
+  "compatibility": "SKILL.md v1.0",
+  "lastVerified": "2026-07-02",
+  "id": "deno-deploy",
+  "sdkLanguages": [
+    "typescript"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "deno-deploy",
+    "deno",
+    "deploy",
+    "cloud",
+    "developer-tools",
+    "observability",
+    "serverless"
+  ]
+}

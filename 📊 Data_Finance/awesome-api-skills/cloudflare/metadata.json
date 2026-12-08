@@ -1,0 +1,49 @@
+{
+  "name": "cloudflare",
+  "version": "1.0.0",
+  "description": "Web performance and security company.",
+  "categories": [
+    "Cloud",
+    "Security"
+  ],
+  "languages": [
+    "typescript",
+    "python"
+  ],
+  "author": "Awesome API Skills Team",
+  "license": "MIT",
+  "links": {
+    "API Reference": "https://developers.cloudflare.com/api/"
+  },
+  "schemaVersion": "1.0.0",
+  "validationStatus": "validated",
+  "maintainer": "Awesome API Skills Team",
+  "lastUpdated": "2026-07-02",
+  "documentationSource": "https://developers.cloudflare.com/api/",
+  "supportedAgents": [
+    "cursor",
+    "claude-code",
+    "cline",
+    "continue"
+  ],
+  "compatibility": "SKILL.md v1.0",
+  "lastVerified": "2026-07-02",
+  "id": "cloudflare",
+  "sdkLanguages": [
+    "typescript",
+    "python"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "cloudflare",
+    "cloud",
+    "security",
+    "queues",
+    "observability",
+    "serverless",
+    "auth"
+  ]
+}

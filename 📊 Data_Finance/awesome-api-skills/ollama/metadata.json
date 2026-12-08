@@ -1,0 +1,75 @@
+{
+  "name": "ollama",
+  "version": "1.0.0",
+  "description": "Get up and running with large language models locally.",
+  "categories": [
+    "AI",
+    "Developer Tools"
+  ],
+  "languages": [
+    "yaml",
+    "bash"
+  ],
+  "author": "Awesome API Skills Team",
+  "license": "MIT",
+  "links": {
+    "Ollama Docs": "https://github.com/ollama/ollama"
+  },
+  "learningLevel": "beginner",
+  "useCases": [
+    "Local AI Inference"
+  ],
+  "deploymentTargets": [
+    "docker",
+    "linux"
+  ],
+  "ecosystem": "ai",
+  "maintainers": [
+    "ollama"
+  ],
+  "stability": "production",
+  "relationships": [
+    {
+      "target": "vllm",
+      "type": "alternative_to"
+    },
+    {
+      "target": "langchain",
+      "type": "integrates_with"
+    },
+    {
+      "target": "openai",
+      "type": "alternative_to"
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "validationStatus": "validated",
+  "maintainer": "Awesome API Skills Team",
+  "lastUpdated": "2026-07-02",
+  "documentationSource": "https://github.com/ollama/ollama",
+  "supportedAgents": [
+    "cursor",
+    "claude-code",
+    "cline",
+    "continue"
+  ],
+  "compatibility": "SKILL.md v1.0",
+  "lastVerified": "2026-07-02",
+  "id": "ollama",
+  "sdkLanguages": [
+    "yaml",
+    "bash"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "ollama",
+    "ai",
+    "developer-tools",
+    "embeddings",
+    "observability",
+    "auth"
+  ]
+}

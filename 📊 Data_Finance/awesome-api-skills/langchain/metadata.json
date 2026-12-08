@@ -1,0 +1,77 @@
+{
+  "name": "langchain",
+  "version": "1.0.0",
+  "description": "Framework for developing applications powered by language models.",
+  "categories": [
+    "AI",
+    "Developer Tools"
+  ],
+  "languages": [
+    "python"
+  ],
+  "author": "Awesome API Skills Team",
+  "license": "MIT",
+  "links": {
+    "LangChain Docs": "https://python.langchain.com/docs/get_started/introduction"
+  },
+  "learningLevel": "intermediate",
+  "useCases": [
+    "RAG",
+    "Agents",
+    "Chains"
+  ],
+  "deploymentTargets": [
+    "any"
+  ],
+  "ecosystem": "ai",
+  "maintainers": [
+    "langchain-ai"
+  ],
+  "stability": "production",
+  "relationships": [
+    {
+      "target": "llamaindex",
+      "type": "alternative_to"
+    },
+    {
+      "target": "openai",
+      "type": "integrates_with"
+    },
+    {
+      "target": "pinecone",
+      "type": "integrates_with"
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "validationStatus": "validated",
+  "maintainer": "Awesome API Skills Team",
+  "lastUpdated": "2026-07-02",
+  "documentationSource": "https://python.langchain.com/docs/get_started/introduction",
+  "supportedAgents": [
+    "cursor",
+    "claude-code",
+    "cline",
+    "continue"
+  ],
+  "compatibility": "SKILL.md v1.0",
+  "lastVerified": "2026-07-02",
+  "id": "langchain",
+  "sdkLanguages": [
+    "python"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "langchain",
+    "ai",
+    "developer-tools",
+    "embeddings",
+    "vector",
+    "rag",
+    "sql",
+    "streaming",
+    "observability"
+  ]
+}

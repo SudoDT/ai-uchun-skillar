@@ -1,0 +1,66 @@
+{
+  "name": "helm",
+  "version": "1.0.0",
+  "description": "The package manager for Kubernetes.",
+  "categories": [
+    "Developer Tools",
+    "Infrastructure"
+  ],
+  "languages": [
+    "yaml"
+  ],
+  "author": "Awesome API Skills Team",
+  "license": "MIT",
+  "links": {
+    "Helm Docs": "https://helm.sh/docs/"
+  },
+  "learningLevel": "intermediate",
+  "useCases": [
+    "Kubernetes Deployment"
+  ],
+  "deploymentTargets": [
+    "kubernetes"
+  ],
+  "ecosystem": "devops",
+  "maintainers": [
+    "cncf"
+  ],
+  "stability": "production",
+  "relationships": [
+    {
+      "target": "kubernetes",
+      "type": "depends_on"
+    },
+    {
+      "target": "argo-cd",
+      "type": "integrates_with"
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "validationStatus": "validated",
+  "maintainer": "Awesome API Skills Team",
+  "lastUpdated": "2026-07-02",
+  "documentationSource": "https://helm.sh/docs/",
+  "supportedAgents": [
+    "cursor",
+    "claude-code",
+    "cline",
+    "continue"
+  ],
+  "compatibility": "SKILL.md v1.0",
+  "lastVerified": "2026-07-02",
+  "id": "helm",
+  "sdkLanguages": [
+    "yaml"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "helm",
+    "developer-tools",
+    "infrastructure",
+    "observability"
+  ]
+}

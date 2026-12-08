@@ -1,0 +1,67 @@
+{
+  "name": "sveltekit",
+  "version": "1.0.0",
+  "description": "Web development, streamlined.",
+  "categories": [
+    "Frontend Frameworks"
+  ],
+  "languages": [
+    "typescript"
+  ],
+  "author": "Awesome API Skills Team",
+  "license": "MIT",
+  "links": {
+    "SvelteKit Docs": "https://kit.svelte.dev/docs"
+  },
+  "learningLevel": "intermediate",
+  "useCases": [
+    "SSR",
+    "Performance"
+  ],
+  "deploymentTargets": [
+    "vercel",
+    "docker",
+    "cloudflare"
+  ],
+  "ecosystem": "svelte",
+  "maintainers": [
+    "rich-harris"
+  ],
+  "stability": "production",
+  "relationships": [
+    {
+      "target": "nextjs",
+      "type": "alternative_to"
+    },
+    {
+      "target": "vercel",
+      "type": "deploys_to"
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "validationStatus": "validated",
+  "maintainer": "Awesome API Skills Team",
+  "lastUpdated": "2026-07-02",
+  "documentationSource": "https://kit.svelte.dev/docs",
+  "supportedAgents": [
+    "cursor",
+    "claude-code",
+    "cline",
+    "continue"
+  ],
+  "compatibility": "SKILL.md v1.0",
+  "lastVerified": "2026-07-02",
+  "id": "sveltekit",
+  "sdkLanguages": [
+    "typescript"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "sveltekit",
+    "frontend-frameworks",
+    "observability"
+  ]
+}

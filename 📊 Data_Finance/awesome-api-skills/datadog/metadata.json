@@ -1,0 +1,49 @@
+{
+  "name": "datadog",
+  "version": "1.0.0",
+  "description": "Observability and security platform.",
+  "categories": [
+    "Monitoring",
+    "DevOps"
+  ],
+  "languages": [
+    "typescript",
+    "python"
+  ],
+  "author": "Awesome API Skills Team",
+  "license": "MIT",
+  "links": {
+    "API Reference": "https://docs.datadoghq.com/api/"
+  },
+  "schemaVersion": "1.0.0",
+  "validationStatus": "validated",
+  "maintainer": "Awesome API Skills Team",
+  "lastUpdated": "2026-07-02",
+  "documentationSource": "https://docs.datadoghq.com/api/",
+  "supportedAgents": [
+    "cursor",
+    "claude-code",
+    "cline",
+    "continue"
+  ],
+  "compatibility": "SKILL.md v1.0",
+  "lastVerified": "2026-07-02",
+  "id": "datadog",
+  "sdkLanguages": [
+    "typescript",
+    "python"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "datadog",
+    "monitoring",
+    "devops",
+    "queues",
+    "observability",
+    "serverless",
+    "auth"
+  ]
+}

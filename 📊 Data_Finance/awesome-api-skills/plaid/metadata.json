@@ -1,0 +1,54 @@
+{
+  "name": "plaid",
+  "version": "1.0.0",
+  "description": "Financial technology platform to connect bank accounts.",
+  "categories": [
+    "Payments",
+    "Finance"
+  ],
+  "languages": [
+    "typescript",
+    "python"
+  ],
+  "author": "Awesome API Skills Team",
+  "license": "MIT",
+  "links": {
+    "API Reference": "https://plaid.com/docs/api/"
+  },
+  "relationships": [
+    {
+      "target": "stripe",
+      "type": "works_well_with"
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "validationStatus": "validated",
+  "maintainer": "Awesome API Skills Team",
+  "lastUpdated": "2026-07-02",
+  "documentationSource": "https://plaid.com/docs/api/",
+  "supportedAgents": [
+    "cursor",
+    "claude-code",
+    "cline",
+    "continue"
+  ],
+  "compatibility": "SKILL.md v1.0",
+  "lastVerified": "2026-07-02",
+  "id": "plaid",
+  "sdkLanguages": [
+    "typescript",
+    "python"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "plaid",
+    "payments",
+    "finance",
+    "webhooks",
+    "queues",
+    "auth"
+  ]
+}

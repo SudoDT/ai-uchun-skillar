@@ -1,0 +1,57 @@
+{
+  "name": "clerk",
+  "version": "1.0.0",
+  "description": "Authentication and User Management.",
+  "categories": [
+    "Authentication",
+    "Security"
+  ],
+  "languages": [
+    "typescript",
+    "python",
+    "go"
+  ],
+  "author": "Awesome API Skills Team",
+  "license": "MIT",
+  "links": {
+    "Backend API": "https://clerk.com/docs/reference/backend-api"
+  },
+  "relatedSkills": [
+    "neon",
+    "supabase",
+    "resend"
+  ],
+  "schemaVersion": "1.0.0",
+  "validationStatus": "validated",
+  "maintainer": "Awesome API Skills Team",
+  "lastUpdated": "2026-07-02",
+  "documentationSource": "https://clerk.com/docs/reference/backend-api",
+  "supportedAgents": [
+    "cursor",
+    "claude-code",
+    "cline",
+    "continue"
+  ],
+  "compatibility": "SKILL.md v1.0",
+  "lastVerified": "2026-07-02",
+  "id": "clerk",
+  "sdkLanguages": [
+    "typescript",
+    "python",
+    "go"
+  ],
+  "authType": "bearer",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "clerk",
+    "authentication",
+    "security",
+    "webhooks",
+    "queues",
+    "observability",
+    "serverless",
+    "auth"
+  ]
+}

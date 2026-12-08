@@ -1,0 +1,67 @@
+{
+  "name": "jaeger",
+  "version": "1.0.0",
+  "description": "Open source, end-to-end distributed tracing.",
+  "categories": [
+    "Observability"
+  ],
+  "languages": [
+    "yaml"
+  ],
+  "author": "Awesome API Skills Team",
+  "license": "MIT",
+  "links": {
+    "Jaeger Docs": "https://www.jaegertracing.io/docs/"
+  },
+  "learningLevel": "advanced",
+  "useCases": [
+    "Distributed Tracing",
+    "Performance"
+  ],
+  "deploymentTargets": [
+    "kubernetes",
+    "docker"
+  ],
+  "ecosystem": "devops",
+  "maintainers": [
+    "cncf"
+  ],
+  "stability": "production",
+  "relationships": [
+    {
+      "target": "opentelemetry",
+      "type": "depends_on"
+    },
+    {
+      "target": "grafana",
+      "type": "integrates_with"
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "validationStatus": "validated",
+  "maintainer": "Awesome API Skills Team",
+  "lastUpdated": "2026-07-02",
+  "documentationSource": "https://www.jaegertracing.io/docs/",
+  "supportedAgents": [
+    "cursor",
+    "claude-code",
+    "cline",
+    "continue"
+  ],
+  "compatibility": "SKILL.md v1.0",
+  "lastVerified": "2026-07-02",
+  "id": "jaeger",
+  "sdkLanguages": [
+    "yaml"
+  ],
+  "authType": "oauth2",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "jaeger",
+    "observability",
+    "oauth2",
+    "auth"
+  ]
+}

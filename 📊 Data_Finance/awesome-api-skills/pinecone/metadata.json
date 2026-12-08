@@ -1,0 +1,57 @@
+{
+  "name": "pinecone",
+  "version": "1.0.0",
+  "description": "Vector database for machine learning apps.",
+  "categories": [
+    "Databases",
+    "AI"
+  ],
+  "languages": [
+    "typescript",
+    "python",
+    "go"
+  ],
+  "author": "Awesome API Skills Team",
+  "license": "MIT",
+  "links": {
+    "API Reference": "https://docs.pinecone.io/reference/api/introduction"
+  },
+  "relatedSkills": [
+    "openai",
+    "anthropic",
+    "upstash"
+  ],
+  "schemaVersion": "1.0.0",
+  "validationStatus": "validated",
+  "maintainer": "Awesome API Skills Team",
+  "lastUpdated": "2026-07-02",
+  "documentationSource": "https://docs.pinecone.io/reference/api/introduction",
+  "supportedAgents": [
+    "cursor",
+    "claude-code",
+    "cline",
+    "continue"
+  ],
+  "compatibility": "SKILL.md v1.0",
+  "lastVerified": "2026-07-02",
+  "id": "pinecone",
+  "sdkLanguages": [
+    "typescript",
+    "python",
+    "go"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "pinecone",
+    "databases",
+    "ai",
+    "embeddings",
+    "vector",
+    "rag",
+    "queues",
+    "serverless"
+  ]
+}

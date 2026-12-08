@@ -1,0 +1,72 @@
+{
+  "name": "nestjs",
+  "version": "1.0.0",
+  "description": "A progressive Node.js framework for building efficient, reliable and scalable server-side applications.",
+  "categories": [
+    "Backend Frameworks"
+  ],
+  "languages": [
+    "typescript"
+  ],
+  "author": "Awesome API Skills Team",
+  "license": "MIT",
+  "links": {
+    "NestJS Docs": "https://docs.nestjs.com/"
+  },
+  "learningLevel": "advanced",
+  "useCases": [
+    "Enterprise APIs",
+    "Microservices"
+  ],
+  "deploymentTargets": [
+    "docker",
+    "kubernetes",
+    "railway"
+  ],
+  "ecosystem": "typescript",
+  "maintainers": [
+    "nestjs"
+  ],
+  "stability": "production",
+  "relationships": [
+    {
+      "target": "express",
+      "type": "extended_by"
+    },
+    {
+      "target": "docker",
+      "type": "deploys_to"
+    },
+    {
+      "target": "kubernetes",
+      "type": "deploys_to"
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "validationStatus": "validated",
+  "maintainer": "Awesome API Skills Team",
+  "lastUpdated": "2026-07-02",
+  "documentationSource": "https://docs.nestjs.com/",
+  "supportedAgents": [
+    "cursor",
+    "claude-code",
+    "cline",
+    "continue"
+  ],
+  "compatibility": "SKILL.md v1.0",
+  "lastVerified": "2026-07-02",
+  "id": "nestjs",
+  "sdkLanguages": [
+    "typescript"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "nestjs",
+    "backend-frameworks",
+    "observability",
+    "auth"
+  ]
+}

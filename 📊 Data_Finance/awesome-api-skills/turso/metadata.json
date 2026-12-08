@@ -1,0 +1,56 @@
+{
+  "name": "turso",
+  "version": "1.0.0",
+  "description": "Edge SQLite database based on libSQL.",
+  "categories": [
+    "Databases",
+    "Cloud"
+  ],
+  "languages": [
+    "typescript",
+    "python",
+    "go",
+    "rust"
+  ],
+  "author": "Awesome API Skills Team",
+  "license": "MIT",
+  "links": {
+    "Turso Documentation": "https://docs.turso.tech"
+  },
+  "relatedSkills": [
+    "fly",
+    "render"
+  ],
+  "schemaVersion": "1.0.0",
+  "validationStatus": "validated",
+  "maintainer": "Awesome API Skills Team",
+  "lastUpdated": "2026-07-02",
+  "documentationSource": "https://docs.turso.tech",
+  "supportedAgents": [
+    "cursor",
+    "claude-code",
+    "cline",
+    "continue"
+  ],
+  "compatibility": "SKILL.md v1.0",
+  "lastVerified": "2026-07-02",
+  "id": "turso",
+  "sdkLanguages": [
+    "typescript",
+    "python",
+    "go",
+    "rust"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "turso",
+    "databases",
+    "cloud",
+    "sql",
+    "queues",
+    "serverless"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "name": "loki",
+  "version": "1.0.0",
+  "description": "Like Prometheus, but for logs.",
+  "categories": [
+    "Observability"
+  ],
+  "languages": [
+    "yaml"
+  ],
+  "author": "Awesome API Skills Team",
+  "license": "MIT",
+  "links": {
+    "Loki Docs": "https://grafana.com/docs/loki/latest/"
+  },
+  "learningLevel": "intermediate",
+  "useCases": [
+    "Log Aggregation"
+  ],
+  "deploymentTargets": [
+    "kubernetes",
+    "docker"
+  ],
+  "ecosystem": "devops",
+  "maintainers": [
+    "grafana-labs"
+  ],
+  "stability": "production",
+  "relationships": [
+    {
+      "target": "grafana",
+      "type": "depends_on"
+    },
+    {
+      "target": "prometheus",
+      "type": "works_well_with"
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "validationStatus": "validated",
+  "maintainer": "Awesome API Skills Team",
+  "lastUpdated": "2026-07-02",
+  "documentationSource": "https://grafana.com/docs/loki/latest/",
+  "supportedAgents": [
+    "cursor",
+    "claude-code",
+    "cline",
+    "continue"
+  ],
+  "compatibility": "SKILL.md v1.0",
+  "lastVerified": "2026-07-02",
+  "id": "loki",
+  "sdkLanguages": [
+    "yaml"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "loki",
+    "observability"
+  ]
+}

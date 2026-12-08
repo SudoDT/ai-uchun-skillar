@@ -1,0 +1,61 @@
+{
+  "name": "git",
+  "version": "1.0.0",
+  "description": "Distributed version control system.",
+  "categories": [
+    "Developer Tools"
+  ],
+  "languages": [
+    "yaml"
+  ],
+  "author": "Awesome API Skills Team",
+  "license": "MIT",
+  "links": {
+    "Git Docs": "https://git-scm.com/doc"
+  },
+  "learningLevel": "beginner",
+  "useCases": [
+    "Version Control"
+  ],
+  "deploymentTargets": [
+    "github",
+    "gitlab"
+  ],
+  "ecosystem": "devops",
+  "maintainers": [
+    "git"
+  ],
+  "stability": "production",
+  "relationships": [
+    {
+      "target": "github-actions",
+      "type": "works_well_with"
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "validationStatus": "validated",
+  "maintainer": "Awesome API Skills Team",
+  "lastUpdated": "2026-07-02",
+  "documentationSource": "https://git-scm.com/doc",
+  "supportedAgents": [
+    "cursor",
+    "claude-code",
+    "cline",
+    "continue"
+  ],
+  "compatibility": "SKILL.md v1.0",
+  "lastVerified": "2026-07-02",
+  "id": "git",
+  "sdkLanguages": [
+    "yaml"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "git",
+    "developer-tools",
+    "observability"
+  ]
+}

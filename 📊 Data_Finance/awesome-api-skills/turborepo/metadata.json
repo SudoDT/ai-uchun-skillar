@@ -1,0 +1,65 @@
+{
+  "name": "turborepo",
+  "version": "1.0.0",
+  "description": "High-performance build system for JavaScript and TypeScript codebases.",
+  "categories": [
+    "Developer Tools"
+  ],
+  "languages": [
+    "json"
+  ],
+  "author": "Awesome API Skills Team",
+  "license": "MIT",
+  "links": {
+    "TurboRepo Docs": "https://turbo.build/repo/docs"
+  },
+  "learningLevel": "intermediate",
+  "useCases": [
+    "Monorepo",
+    "Build System"
+  ],
+  "deploymentTargets": [
+    "vercel"
+  ],
+  "ecosystem": "javascript",
+  "maintainers": [
+    "vercel"
+  ],
+  "stability": "production",
+  "relationships": [
+    {
+      "target": "nextjs",
+      "type": "works_well_with"
+    },
+    {
+      "target": "github-actions",
+      "type": "integrates_with"
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "validationStatus": "validated",
+  "maintainer": "Awesome API Skills Team",
+  "lastUpdated": "2026-07-02",
+  "documentationSource": "https://turbo.build/repo/docs",
+  "supportedAgents": [
+    "cursor",
+    "claude-code",
+    "cline",
+    "continue"
+  ],
+  "compatibility": "SKILL.md v1.0",
+  "lastVerified": "2026-07-02",
+  "id": "turborepo",
+  "sdkLanguages": [
+    "json"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "turborepo",
+    "developer-tools",
+    "observability"
+  ]
+}

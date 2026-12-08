@@ -1,0 +1,67 @@
+{
+  "name": "playwright",
+  "version": "1.0.0",
+  "description": "End-to-end testing for modern web apps.",
+  "categories": [
+    "Developer Tools",
+    "Testing"
+  ],
+  "languages": [
+    "typescript"
+  ],
+  "author": "Awesome API Skills Team",
+  "license": "MIT",
+  "links": {
+    "Playwright Docs": "https://playwright.dev/docs/intro"
+  },
+  "learningLevel": "intermediate",
+  "useCases": [
+    "E2E Testing",
+    "Automation"
+  ],
+  "deploymentTargets": [
+    "github-actions"
+  ],
+  "ecosystem": "javascript",
+  "maintainers": [
+    "microsoft"
+  ],
+  "stability": "production",
+  "relationships": [
+    {
+      "target": "github-actions",
+      "type": "integrates_with"
+    },
+    {
+      "target": "nextjs",
+      "type": "works_well_with"
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "validationStatus": "validated",
+  "maintainer": "Awesome API Skills Team",
+  "lastUpdated": "2026-07-02",
+  "documentationSource": "https://playwright.dev/docs/intro",
+  "supportedAgents": [
+    "cursor",
+    "claude-code",
+    "cline",
+    "continue"
+  ],
+  "compatibility": "SKILL.md v1.0",
+  "lastVerified": "2026-07-02",
+  "id": "playwright",
+  "sdkLanguages": [
+    "typescript"
+  ],
+  "authType": "none",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "playwright",
+    "developer-tools",
+    "testing",
+    "observability"
+  ]
+}

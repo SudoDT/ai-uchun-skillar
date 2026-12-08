@@ -1,0 +1,51 @@
+{
+  "name": "posthog",
+  "version": "1.0.0",
+  "description": "Open-source product analytics, session recording, and feature flags.",
+  "categories": [
+    "Analytics"
+  ],
+  "languages": [
+    "typescript",
+    "python",
+    "go"
+  ],
+  "author": "Awesome API Skills Team",
+  "license": "MIT",
+  "links": {
+    "PostHog Node SDK": "https://posthog.com/docs/libraries/node"
+  },
+  "relatedSkills": [
+    "mixpanel"
+  ],
+  "schemaVersion": "1.0.0",
+  "validationStatus": "validated",
+  "maintainer": "Awesome API Skills Team",
+  "lastUpdated": "2026-07-02",
+  "documentationSource": "https://posthog.com/docs/libraries/node",
+  "supportedAgents": [
+    "cursor",
+    "claude-code",
+    "cline",
+    "continue"
+  ],
+  "compatibility": "SKILL.md v1.0",
+  "lastVerified": "2026-07-02",
+  "id": "posthog",
+  "sdkLanguages": [
+    "typescript",
+    "python",
+    "go"
+  ],
+  "authType": "api_key",
+  "official": false,
+  "verified": false,
+  "verificationTier": "schema_validated",
+  "tags": [
+    "posthog",
+    "analytics",
+    "queues",
+    "observability",
+    "serverless"
+  ]
+}
