@@ -1,0 +1,122 @@
+# ============================================================
+#  .gitattributes — barqaror line-endings va binary aniqlash
+# ============================================================
+
+# Default: matn fayllar normalizatsiya qilinadi, repoda LF saqlanadi
+* text=auto eol=lf
+
+# --- Aniq matn turlari ---
+*.md      text eol=lf
+*.mdx     text eol=lf
+*.txt     text eol=lf
+*.json    text eol=lf
+*.jsonc   text eol=lf
+*.yaml    text eol=lf
+*.yml     text eol=lf
+*.toml    text eol=lf
+*.ini     text eol=lf
+*.cfg     text eol=lf
+*.csv     text eol=lf
+*.tsv     text eol=lf
+*.xml     text eol=lf
+*.xsd     text eol=lf
+*.html    text eol=lf
+*.htm     text eol=lf
+*.css     text eol=lf
+*.scss    text eol=lf
+*.less    text eol=lf
+*.js      text eol=lf
+*.mjs     text eol=lf
+*.cjs     text eol=lf
+*.jsx     text eol=lf
+*.ts      text eol=lf
+*.tsx     text eol=lf
+*.vue     text eol=lf
+*.svelte  text eol=lf
+*.py      text eol=lf
+*.rb      text eol=lf
+*.go      text eol=lf
+*.rs      text eol=lf
+*.java    text eol=lf
+*.kt      text eol=lf
+*.swift   text eol=lf
+*.c       text eol=lf
+*.h       text eol=lf
+*.cpp     text eol=lf
+*.hpp     text eol=lf
+*.cs      text eol=lf
+*.php     text eol=lf
+*.sh      text eol=lf
+*.bash    text eol=lf
+*.zsh     text eol=lf
+*.fish    text eol=lf
+*.ps1     text eol=lf
+*.psm1    text eol=lf
+*.bat     text eol=crlf
+*.cmd     text eol=crlf
+*.sql     text eol=lf
+*.graphql text eol=lf
+*.gql     text eol=lf
+*.dockerfile text eol=lf
+Dockerfile   text eol=lf
+Makefile     text eol=lf
+*.mk         text eol=lf
+
+# --- Binary turlar (diff qilinmasin) ---
+*.jpg     binary
+*.jpeg    binary
+*.png     binary
+*.gif     binary
+*.webp    binary
+*.avif    binary
+*.ico     binary
+*.bmp     binary
+*.tiff    binary
+*.psd     binary
+*.ai      binary
+*.sketch  binary
+*.fig     binary
+*.mp4     binary
+*.mov     binary
+*.avi     binary
+*.mkv     binary
+*.webm    binary
+*.mp3     binary
+*.wav     binary
+*.ogg     binary
+*.flac    binary
+*.m4a     binary
+*.aac     binary
+*.pdf     binary
+*.epub    binary
+*.mobi    binary
+*.zip     binary
+*.tar     binary
+*.gz      binary
+*.7z      binary
+*.rar     binary
+*.ttf     binary
+*.otf     binary
+*.woff    binary
+*.woff2   binary
+*.eot     binary
+*.so      binary
+*.dll     binary
+*.dylib   binary
+*.exe     binary
+*.bin     binary
+*.wasm    binary
+*.onnx    binary
+*.pt      binary
+*.pth     binary
+*.safetensors binary
+*.h5      binary
+*.pkl     binary
+*.joblib  binary
+*.npy     binary
+*.npz     binary
+
+# --- Linguist: statistika uchun (ixtiyoriy) ---
+*.md linguist-documentation
+*.csv linguist-data
+*.ipynb linguist-documentation

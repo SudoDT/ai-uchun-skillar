@@ -1,0 +1,62 @@
+MIT License
+
+Copyright (c) 2026 SudoDT
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+IMPORTANT NOTICE / MUHIM OGOHLANTIRISH
+======================================
+
+1. This MIT license applies ONLY to the repository structure, this README,
+   the categorization and the annotations created by the repository owner.
+   The license DOES NOT apply to the individual skill libraries contained
+   in this repository.
+
+   Ushbu MIT litsenziyasi FAQAT repo tuzilmasi, README, kategoriyalash va
+   repo egasi tomonidan yozilgan izohlarga tegishli. Litsenziya repo ichidagi
+   alohida skill kutubxonalariga TEGISHLI EMAS.
+
+2. Each skill folder belongs to its original author and is distributed under
+   that author's own license. Check the LICENSE file inside each skill folder.
+
+   Har bir skill papkasi o'z muallifiga tegishli va o'sha muallifning o'z
+   litsenziyasi ostida tarqatiladi. Har bir skill papkasi ichidagi LICENSE
+   faylini tekshiring.
+
+3. This repository is an AGGREGATOR. The owner is not the author of the
+   individual skills. All skills were collected from public open-source
+   sources and are included UNMODIFIED.
+
+   Bu repo — AGREGATOR. Egasi alohida skill'lar muallifi emas. Barcha
+   skill'lar ochiq manbalardan yig'ilgan va O'ZGARTIRILMAGAN holda kiritilgan.
+
+4. If you are an author and want your work removed from this repository,
+   open an issue-free request by contacting the repository owner. Removal
+   will be done promptly.
+
+   Agar siz muallif bo'lsangiz va ishingiz bu repodan olib tashlanishini
+   xohlasangiz, repo egasiga murojaat qiling. Darhol o'chiriladi.
+
+5. Third-party assets (fonts, music, images, videos) remain under their
+   original licenses.
+
+   Uchinchi tomon resurslari (shriftlar, musiqa, rasmlar, videolar) o'z
+   asl litsenziyalari ostida qoladi.
