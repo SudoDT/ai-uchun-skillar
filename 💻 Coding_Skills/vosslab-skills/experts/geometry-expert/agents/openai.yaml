@@ -1,0 +1,4 @@
+interface:
+  display_name: "Geometry Expert"
+  short_description: "Solve computational and geometric problems"
+  default_prompt: "Use $geometry-expert to design, implement, debug, or review a computational, discrete, algebraic, or conformal geometry task."

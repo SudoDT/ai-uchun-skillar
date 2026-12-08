@@ -1,0 +1,4 @@
+interface:
+  display_name: "Related Projects Docs"
+  short_description: "Guide visitors to comparable projects and resources"
+  default_prompt: "Use $see-also-docs to guide visitors to comparable projects, alternatives, and related resources."

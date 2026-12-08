@@ -1,0 +1,4 @@
+interface:
+  display_name: "Screenshot Docs"
+  short_description: "Capture app screenshots or short GIF demonstrations for docs"
+  default_prompt: "Use $screenshot-docs to choose and capture static screenshots or a short animated GIF demonstration, then embed the visuals into README.md and docs/."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prune Test Burden"
+  short_description: "Remove costly low-value tests; retain meaningful protection"
+  default_prompt: "Use $prune-tests to reduce permanent test maintenance burden in this repository. Remove costly or low-value tests and infrastructure, while retaining simple deterministic tests with meaningful stable protection."

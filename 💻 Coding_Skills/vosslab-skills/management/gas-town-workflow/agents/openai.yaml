@@ -1,0 +1,4 @@
+interface:
+  display_name: "Gas Town Workflow"
+  short_description: "Role-mapped multi-agent workflow routing"
+  default_prompt: "Use $gas-town-workflow to set up role-mapped agents and convoy-style task decomposition for this project."
