@@ -2,7 +2,7 @@
 
 > To'liq, papkama-papka indeks. Har bir skill nima qilishi, qaysi holatda ishlatilishi.
 
-**Jami:** 19 kategoriya · 120+ kutubxona · 11,588 papka · 31,963 fayl · ~828 MB
+**Jami:** 19 kategoriya · 120+ kutubxona · 11,588 papka · 29,910 fayl · ~340 MB
 
 ---
 

@@ -8,11 +8,12 @@
 
 [![Skills](https://img.shields.io/badge/Skills-120%2B-4B32C3?style=flat-square)](./)
 [![Categories](https://img.shields.io/badge/Categories-19-00A6ED?style=flat-square)](./)
-[![Files](https://img.shields.io/badge/Files-31%2C963-2EA043?style=flat-square)](./)
-[![Size](https://img.shields.io/badge/Size-~828%20MB-F5A623?style=flat-square)](./)
+[![Files](https://img.shields.io/badge/Files-29%2C910-2EA043?style=flat-square)](./)
+[![Size](https://img.shields.io/badge/Size-~340%20MB-F5A623?style=flat-square)](./)
 [![i18n](https://img.shields.io/badge/i18n-UZ%20%7C%20EN%20%7C%20RU%20%7C%20TR-7B61FF?style=flat-square)](./)
 [![Status](https://img.shields.io/badge/Status-Read--Only-red?style=flat-square)](./CONTRIBUTING.md)
 [![License](https://img.shields.io/badge/License-MIT%20%2B%20Upstream-important?style=flat-square)](./LICENSE)
+[![Commits](https://img.shields.io/badge/Commits-20-blue?style=flat-square)](./)
 
 **🇺🇿 O'zbekcha** · **🇬🇧 English** · **🇷🇺 Русский** · **🇹🇷 Türkçe**
 
@@ -130,7 +131,7 @@ cp -r "💻 Coding_Skills/thoughtbot-skills" .claude/skills/
 | 🧩 **replica-skill-main** | 27 | Replica — 11 bosqichli mahsulot qurish tizimi |
 | 🧩 **security-audit-skill-main** | 20 | Xavfsizlik auditi |
 
-**Jami:** 19 papka · 11,588 ta papka · **31,963 ta fayl** · ~828 MB
+**Jami:** 19 papka · 11,588 ta papka · **29,910 ta fayl** · ~340 MB
 
 ---
 
@@ -341,6 +342,27 @@ skills/skill-creator/SKILL.md ni o'qi va menga
 
 ---
 
+## 🔖 Repozitoriy ma'lumotlari
+
+| Parametr | Qiymat |
+|---|---|
+| **Ko'rinish** | 🌍 Public (hammaga ochiq) |
+| **Branch** | `main` (himoyalangan) |
+| **Commitlar** | 20 |
+| **Fayllar** | 29,910 |
+| **Hajm** | ~340 MB |
+| **Force-push** | ❌ Taqiqlangan |
+| **Branch o'chirish** | ❌ Taqiqlangan |
+| **Pull Request** | 1 tasdiq talab qilinadi |
+| **Issues / Wiki / Projects / Discussions** | ❌ O'chirilgan |
+| **Topics** | 20 ta (qidiruv uchun) |
+
+### Topics — qidiruvda topilishi uchun
+
+`ai` · `ai-agents` · `agent-skills` · `agentic-ai` · `anthropic` · `awesome-list` · `awesome-skills` · `claude` · `claude-code` · `claude-skills` · `cline` · `context-engineering` · `copilot` · `cursor` · `llm` · `mcp` · `open-source` · `prompt-engineering` · `python` · `rag`
+
+---
+
 ## 🔒 Read-Only siyosati
 
 > **Bu repozitoriy — faqat o'qish uchun. Hech kim tahrirlay olmaydi.**
@@ -358,7 +380,7 @@ Repozitoriy **ochiq (public)** — klonlash mumkin, lekin **hech kim `main` bran
 
 **Nega bunday?**
 
-1. **Butunlik** — 31,963 fayl turli manbalardan; har kim o'zgartirsa, sifat buziladi
+1. **Butunlik** — 29,910 fayl turli manbalardan; har kim o'zgartirsa, sifat buziladi
 2. **Xavfsizlik** — skill'lar AI'ning xatti-harakatini boshqaradi; zararli o'zgartirish xavfli
 3. **Barqarorlik** — skill'lar interfeysi o'zgarmasin (loyihalar shunga tayanadi)
 4. **Manba aniqligi** — har bir skill asl muallifnikidan farq qilmasligi kerak
@@ -408,7 +430,7 @@ cp -r "💻 Coding_Skills/thoughtbot-skills" .claude/skills/
 
 **Status:** 🔒 **Read-Only** — public to view and clone, but **nobody can edit**. No collaborators, forking disabled, issues/PRs closed.
 
-**Contents:** 19 categories · 11,588 folders · 31,963 files · ~828 MB
+**Contents:** 19 categories · 11,588 folders · 29,910 files · ~340 MB
 
 </details>
 
@@ -432,7 +454,7 @@ cp -r "💻 Coding_Skills/thoughtbot-skills" .claude/skills/
 
 **Статус:** 🔒 **Только чтение** — публичный для просмотра и клонирования, но **никто не может редактировать**. Нет соавторов, форки отключены, issues/PR закрыты.
 
-**Содержимое:** 19 категорий · 11 588 папок · 31 963 файла · ~828 МБ
+**Содержимое:** 19 категорий · 11 588 папок · 29 910 файлов · ~340 МБ
 
 </details>
 
@@ -456,7 +478,7 @@ cp -r "💻 Coding_Skills/thoughtbot-skills" .claude/skills/
 
 **Durum:** 🔒 **Salt Okunur** — herkese açık, klonlanabilir, ancak **hiç kimse düzenleyemez**. Katkıcı yok, fork devre dışı, issues/PR kapalı.
 
-**İçerik:** 19 kategori · 11.588 klasör · 31.963 dosya · ~828 MB
+**İçerik:** 19 kategori · 11.588 klasör · 29.910 dosya · ~340 MB
 
 </details>
 
@@ -536,8 +558,8 @@ Har bir skill papkasi **o'z muallifiga** tegishli va **o'z litsenziyasi** ostida
 | Kategoriyalar | 19 |
 | Skill kutubxonalari | 120+ |
 | Papkalar | 11,588 |
-| Fayllar | 31,963 |
-| Umumiy hajm | ~828 MB |
+| Fayllar | 29,910 |
+| Umumiy hajm | ~340 MB |
 | Markdown fayllar | 16,311 |
 | JSON | 3,732 |
 | Python | 3,235 |
